@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --primary-color: lightblue;
+            --primary-width: 400px;
+        }
+        
+        .container {
+            background-color: bisque;
+            height: 650px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            background-color: aquamarine;
+            width: var(--primary-width);
+            height: var(--primary-width);
+            border: 2px solid var(--primary-color);
+            margin: 5px;
+            padding: 5px;
+            box-shadow: 10px/*X-Axis*/ 15px/*Y-Axis*/ 5px/*Blurryness*/ 8px/*Shadow Spread*/ lightcoral;
+        }
+
+        #head {
+            text-shadow: 2px 3px 2px white;
+        }
+
+        img {
+            height: 100px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="box">
+            <img src="Imam.jpeg" alt="">
+            <h2 id="head">Welcome to Tundups's website.</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad et nulla, vitae ipsam recusandae architecto sit exercitationem, impedit, laborum facilis voluptatum asperiores quis autem quam!</p>
+        </div>
+
+    </div>
+</body>
+</html>

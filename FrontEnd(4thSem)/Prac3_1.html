@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Z-Index Toggle with JavaScript</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+
+    .container {
+      position: relative;
+      width: 400px;
+      height: 300px;
+    }
+
+    .box {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      transition: all 0.3s ease;
+      border: 3px solid #333;
+    }
+
+    #box1 {
+      z-index: 1;
+    }
+
+    #box2 {
+      z-index: 2;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Overlapping Images with Z-Index Toggle</h2>
+
+  <div class="container">
+    <div class="box" id="box1">
+      <img src="_.jpeg" alt="Box 1" width="100%" height="100%">
+    </div>
+    <div class="box" id="box2">
+      <img src="Logo.webp" alt="Box 2" width="100%" height="100%">
+    </div>
+  </div>
+
+  <button onclick="swapZIndex()">Swap Z-Index</button>
+
+  <script>
+    let isBox1OnTop = false;
+
+    function swapZIndex() {
+      const box1 = document.getElementById("box1");
+      const box2 = document.getElementById("box2");
+
+      if (isBox1OnTop) {
+        box1.style.zIndex = 1;
+        box2.style.zIndex = 2;
+      } else {
+        box1.style.zIndex = 2;
+        box2.style.zIndex = 1;
+      }
+
+      isBox1OnTop = !isBox1OnTop;
+    }
+  </script>
+
+</body>
+</html>

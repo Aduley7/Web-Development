@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Styled Form Example</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: #f0f4f8;
+padding: 30px;
+}
+form {
+background: #ffffff;
+padding: 25px 30px;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+max-width: 400px;
+margin: auto;
+}
+fieldset {
+border: 2px solid #4a90e2;
+
+border-radius: 8px;
+margin-bottom: 20px;
+padding: 15px;
+}
+legend {
+font-size: 1.2em;
+font-weight: bold;
+color: #4a90e2;
+padding: 0 10px;
+}
+label {
+display: block;
+margin-bottom: 8px;
+font-size: 1em;
+color: #333;
+}
+button {
+background-color: #4a90e2;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 6px;
+font-size: 1em;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+button:hover {
+background-color: #357ab8;
+}
+#output {
+
+margin-top: 20px;
+font-size: 1.1em;
+color: #2e2e2e;
+background-color: #e9f5ff;
+padding: 10px 15px;
+border-left: 4px solid #4a90e2;
+border-radius: 6px;
+}
+</style>
+</head>
+<body>
+<form id="userForm">
+<fieldset>
+<legend>Select Your Gender:</legend>
+<label><input type="radio" name="gender" value="Male"> Male</label>
+<label><input type="radio" name="gender" value="Female"> Female</label>
+<label><input type="radio" name="gender" value="Other"> Other</label>
+</fieldset>
+<fieldset>
+<legend>Select Your Hobbies:</legend>
+<label><input type="checkbox" name="hobby" value="Reading"> Reading</label>
+<label><input type="checkbox" name="hobby" value="Traveling"> Traveling</label>
+<label><input type="checkbox" name="hobby" value="Gaming"> Gaming</label>
+<label><input type="checkbox" name="hobby" value="Cooking"> Cooking</label>
+</fieldset>
+<button type="button" onclick="showSelections()">Submit</button>
+</form>
+<p id="output"></p>
+<script>
+function showSelections() {
+
+let gender = document.querySelector('input[name="gender"]:checked');
+let hobbies = document.querySelectorAll('input[name="hobby"]:checked');
+let output = "Selected Gender: ";
+output += gender ? gender.value : "None";
+output += "<br>Selected Hobbies: ";
+for (let i = 0; i < hobbies.length; i++) {
+output += hobbies[i].value;
+if (i < hobbies.length - 1) {
+output += ", ";
+}
+}
+document.getElementById("output").innerHTML = output;
+}
+</script>
+</body>
+</html>

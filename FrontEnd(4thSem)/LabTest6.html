@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dropdown & List Box with Event Handler and Listener</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(to right, #e0c3fc, #8ec5fc);
+margin: 0;
+padding: 40px;
+display: flex;
+justify-content: center;
+
+align-items: center;
+min-height: 100vh;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+width: 400px;
+}
+h2 {
+text-align: center;
+color: #333;
+}
+label {
+font-weight: bold;
+margin-top: 15px;
+display: block;
+}
+select {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+font-size: 16px;
+border-radius: 5px;
+border: 1px solid #ccc;
+}
+.output {
+margin-top: 20px;
+padding: 10px;
+
+background-color: #f9f9f9;
+border-left: 5px solid #007bff;
+font-size: 16px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Choose a Color and Fruit</h2>
+
+<label for="colorSelect">Select a Color:</label>
+<select id="colorSelect">
+<option value="">-- Select Color --</option>
+<option value="Red">Red</option>
+<option value="Green">Green</option>
+<option value="Blue">Blue</option>
+</select>
+<label for="fruitList">Select a Fruit:</label>
+<select id="fruitList" size="4">
+<option value="Apple">Apple</option>
+<option value="Banana">Banana</option>
+<option value="Mango">Mango</option>
+<option value="Orange">Orange</option>
+</select>
+<div id="output" class="output">Your selection will appear here.</div>
+</div>
+<script src="LT6.js"></script>
+</body>
+</html>
